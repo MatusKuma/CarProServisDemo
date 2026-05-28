@@ -3,10 +3,10 @@
 // Pred nasadením nastav SPREADSHEET_ID a OWNER_EMAIL.
 
 const CONFIG = {
-  SPREADSHEET_ID: "PASTE_YOUR_GOOGLE_SHEET_ID_HERE",
-  SHEET_NAME: "Dopyty",
-  OWNER_EMAIL: "servis@example.com",
-  COMPANY_NAME: "AutoFix Servis"
+  SPREADSHEET_ID: "1E7GQAz68Y1BG5X9AWVJCBYJKOqCfYQ6vPVsSGoQbvJ4",
+  SHEET_NAME: "CarPro Servis",
+  OWNER_EMAIL: "kuma.matus@gmail.com",
+  COMPANY_NAME: "CarPro Servis"
 };
 
 function doGet() {
